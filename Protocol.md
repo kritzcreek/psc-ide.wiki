@@ -6,7 +6,7 @@ Currently the following protocol is supported:
 
 - Request auto completion:
 
-  `completion stub`
+  `complete stub`
 
 - Request type information:
 
