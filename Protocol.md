@@ -20,5 +20,6 @@ Currently the following protocol is supported:
 
   `print`
 
-Quit the server:
-quit
+- Quit the server:
+
+  `quit`
