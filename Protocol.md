@@ -2,7 +2,7 @@ Currently the following protocol is supported:
 
 - Loading modules:
 
-  `load Module.Name'
+  `load Module.Name`
 
 - Request auto completion:
 
