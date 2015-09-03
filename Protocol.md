@@ -1,19 +1,24 @@
 Currently the following protocol is supported:
 
-Loading modules:
-load Module.Name
+- Loading modules:
 
-Request auto completion:
-completion stub
+  `load Module.Name'
 
-Request type information:
-typeLookup identifier
+- Request auto completion:
 
-Get current working directory:
-cwd
+  `completion stub`
 
-Get currently loaded modules:
-print
+- Request type information:
+
+  `typeLookup identifier`
+
+- Get current working directory:
+
+  `cwd`
+
+- Get currently loaded modules:
+
+  `print`
 
 Quit the server:
 quit
