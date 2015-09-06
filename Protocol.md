@@ -4,6 +4,10 @@ Currently the following protocol is supported:
 
   `load Module.Name`
 
+- Loading module with its imports:
+
+  `dependencies Module.Name`
+
 - Request auto completion:
 
   `complete stub`
